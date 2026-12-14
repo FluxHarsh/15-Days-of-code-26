@@ -412,3 +412,12 @@ Done with part2
 - Researched heavily about VisionCse Contest+MCQs Assessment platform named Vision Arena
 
 ---
+
+# DAY3-11th December
+- This day too continuing the same research , architecture, system design
+- [Doc](https://drive.google.com/file/d/1EPjr56qHXF7VXbdNeSIUkP-3nuXVX8o3/view?usp=sharing)
+- <img width="1280" height="675" alt="image" src="https://github.com/user-attachments/assets/221dd987-24f4-4d9e-af9d-8b4257cc6eb4" />
+- <img width="1280" height="746" alt="image" src="https://github.com/user-attachments/assets/421bb86f-d52f-4feb-81ce-b6818cdcdd20" />
+- [Subsequence After One Replacement](https://leetcode.com/submissions/detail/2214819518/)
+
+---
