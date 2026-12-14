@@ -394,3 +394,18 @@ For 2days didn't code much as i went out
 
 ---
 Done with part2
+
+---
+15 Days of code winter 2026
+---
+
+# DAY1-9th December
+- Started Trees from CoderArmy playlist
+1) Match Substring After Replacement [Solution](https://leetcode.com/submissions/detail/2213366844/)
+ 
+2) Binary Tree Preorder Traversal [Solution](https://leetcode.com/submissions/detail/2213401256/)
+
+3) Binary Tree Postorder Traversal [Solution](https://leetcode.com/submissions/detail/2213401928/)
+
+4) Binary Tree Inorder Traversal [Solution](https://leetcode.com/submissions/detail/2213403415/)
+
