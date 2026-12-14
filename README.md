@@ -396,7 +396,11 @@ For 2days didn't code much as i went out
 Done with part2
 
 ---
+---
+---  
+
 15 Days of code winter 2026
+
 ---
 
 # DAY1-9th December
@@ -411,13 +415,13 @@ Done with part2
 
 # DAY2-10th December
 
-- Researched heavily about VisionCse Contest+MCQs Assessment platform named Vision Arena
+-Researched heavily about VisionCse Contest+MCQs Assessment platform named Vision Arena
 
 ---
 
 # DAY3-11th December
 
-- This day too continuing the same research , architecture, system design
+-This day too continuing the same research , architecture, system design
 -[architecture,design doc](https://drive.google.com/file/d/1EPjr56qHXF7VXbdNeSIUkP-3nuXVX8o3/view?usp=sharing)
 - System design Core plaform
 -<img width="1280" height="675" alt="image" src="https://github.com/user-attachments/assets/221dd987-24f4-4d9e-af9d-8b4257cc6eb4" />
@@ -430,5 +434,11 @@ Done with part2
 
 -[Maximum Product of Three Elements After One Replacement](https://leetcode.com/submissions/detail/2215647359/)
 -Learned new system design concept of load balancing 
+
+---
+
+# DAY5-13th December
+
+-Didn't studied anything as i went outside
 
 ---
