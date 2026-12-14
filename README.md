@@ -400,12 +400,15 @@ Done with part2
 ---
 
 # DAY1-9th December
-- Started Trees from CoderArmy playlist
+-Started Trees from CoderArmy playlist
 1) Match Substring After Replacement [Solution](https://leetcode.com/submissions/detail/2213366844/)
- 
 2) Binary Tree Preorder Traversal [Solution](https://leetcode.com/submissions/detail/2213401256/)
-
 3) Binary Tree Postorder Traversal [Solution](https://leetcode.com/submissions/detail/2213401928/)
-
 4) Binary Tree Inorder Traversal [Solution](https://leetcode.com/submissions/detail/2213403415/)
 
+---
+
+# DAY2-10th December
+- Researched heavily about VisionCse Contest+MCQs Assessment platform named Vision Arena
+
+---
